@@ -1,0 +1,1 @@
+This repository features my contribution to my group's UC Berkeley Master's of Information and Data Science capstone project. More details and the project can be found at https://www.ischool.berkeley.edu/projects/2025/medical-icd-code-recommender
